@@ -1,4 +1,4 @@
-# BufferflyGPT
+# ButterflyGPT
 
 - chatbot
     组件、tailwindcss messages
